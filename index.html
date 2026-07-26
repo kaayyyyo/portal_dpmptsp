@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Mata Pimpinan — DPMPTSP Kota Samarinda</title>
+  
+  <!-- Modern Fonts & Font Awesome + Lucide -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Core CSS Styles (Cache Busted v4.0) -->
+  <link rel="stylesheet" href="css/main.css?v=4.0">
+  <link rel="stylesheet" href="css/components.css?v=4.0">
+  <link rel="stylesheet" href="css/portal.css?v=4.0">
+</head>
+<body class="portal-body">
+
+  <!-- Header Navigation -->
+  <header class="portal-header">
+    <div class="container portal-header-inner">
+      <a class="portal-brand" href="index.html" aria-label="Portal Mata Pimpinan">
+        <img src="assets/Logo.jpg" alt="Lambang DPMPTSP Kota Samarinda" class="portal-logo">
+        <span class="portal-title-group">
+          <strong>Portal Mata Pimpinan</strong>
+          <small>DPMPTSP Kota Samarinda</small>
+        </span>
+      </a>
+
+      <nav class="portal-nav" aria-label="Navigasi utama">
+        <a href="#ringkasan" class="active">Ringkasan</a>
+        <a href="#modul">Modul Executive</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+
+      <div class="portal-actions">
+        <div class="clock-container" aria-label="Waktu WITA">
+          <i data-lucide="clock-3"></i>
+          <span><strong id="clockTime">--:--:-- WITA</strong><small id="clockDate">Memuat waktu...</small></span>
+        </div>
+
+        <button class="icon-button" type="button" aria-label="Notifikasi">
+          <i data-lucide="bell"></i>
+          <span class="notification-dot"></span>
+        </button>
+
+        <a href="admin.html" class="profile-link">
+          <span class="profile-avatar">AD</span>
+          <span>Portal Admin</span>
+          <i data-lucide="chevron-down"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Hero & Workspace -->
+  <main>
+    <!-- Hero Section -->
+    <section class="portal-hero container" id="ringkasan">
+      <div class="hero-copy portal-reveal">
+        <p class="eyebrow"><span></span> Command Center Eksekutif DPMPTSP</p>
+        <h1 id="portalGreeting">Mata Pimpinan DPMPTSP</h1>
+        <p>Portofolio analytics dan ringkasan data strategis DPMPTSP Kota Samarinda dalam satu platform terpadu yang presisi, real-time, dan mudah dipahami.</p>
+        <div class="hero-buttons">
+          <a href="dashboard.html" class="btn btn-primary">
+            Buka Dashboard <i data-lucide="arrow-up-right"></i>
+          </a>
+          <a href="#modul" class="btn hero-secondary">
+            Lihat Modul Data <i data-lucide="arrow-down"></i>
+          </a>
+        </div>
+      </div>
+
+      <aside class="portal-overview portal-reveal" aria-label="Status portal">
+        <div class="overview-heading">
+          <span>Integrasi Live API Google Sheets</span>
+          <i data-lucide="more-horizontal"></i>
+        </div>
+        <div class="overview-visual" aria-hidden="true">
+          <svg viewBox="0 0 430 154" preserveAspectRatio="none">
+            <path class="chart-fill" d="M0,132 C32,118 47,126 75,104 C106,80 121,106 152,82 C182,59 206,78 233,55 C264,30 286,58 319,33 C343,15 371,42 430,7 L430,154 L0,154Z"/>
+            <path class="chart-line" d="M0,132 C32,118 47,126 75,104 C106,80 121,106 152,82 C182,59 206,78 233,55 C264,30 286,58 319,33 C343,15 371,42 430,7"/>
+          </svg>
+          <span class="chart-point point-a"></span>
+          <span class="chart-point point-b"></span>
+          <span class="chart-point point-c"></span>
+        </div>
+        <div class="overview-footer">
+          <span><i data-lucide="radio"></i> Terhubung ke Sistem Apps Script</span>
+          <a href="dashboard.html">Pemantauan <i data-lucide="arrow-right"></i></a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Key Metrics Section -->
+    <section class="container metrics-section" aria-label="Ringkasan statistik">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Ikhtisar Kinerja</p>
+          <h2>Indikator Utama Executive</h2>
+        </div>
+        <span class="live-label"><i data-lucide="refresh-cw"></i> Pembaruan Langsung</span>
+      </div>
+
+      <div class="portal-metrics-bar">
+        <article class="portal-metric-item">
+          <div class="portal-metric-icon"><i data-lucide="landmark"></i></div>
+          <div class="portal-metric-data">
+            <span class="portal-metric-lbl">Retribusi PBG YTD</span>
+            <strong class="portal-metric-val" id="qsPBG">-</strong>
+          </div>
+          <i data-lucide="arrow-up-right" class="metric-arrow"></i>
+        </article>
+
+        <article class="portal-metric-item">
+          <div class="portal-metric-icon"><i data-lucide="line-chart"></i></div>
+          <div class="portal-metric-data">
+            <span class="portal-metric-lbl">Realisasi Investasi</span>
+            <strong class="portal-metric-val" id="qsInvestasi">-</strong>
+          </div>
+          <i data-lucide="arrow-up-right" class="metric-arrow"></i>
+        </article>
+
+        <article class="portal-metric-item">
+          <div class="portal-metric-icon"><i data-lucide="star"></i></div>
+          <div class="portal-metric-data">
+            <span class="portal-metric-lbl">Indeks Kepuasan (SKM)</span>
+            <strong class="portal-metric-val" id="qsSKM">-</strong>
+          </div>
+          <i data-lucide="arrow-up-right" class="metric-arrow"></i>
+        </article>
+
+        <article class="portal-metric-item">
+          <div class="portal-metric-icon"><i data-lucide="users-round"></i></div>
+          <div class="portal-metric-data">
+            <span class="portal-metric-lbl">Personil Dinas</span>
+            <strong class="portal-metric-val" id="qsPegawai">-</strong>
+          </div>
+          <i data-lucide="arrow-up-right" class="metric-arrow"></i>
+        </article>
+      </div>
+    </section>
+
+    <!-- Workspace Grid -->
+    <section class="container workspace-grid">
+      <article class="info-panel activity-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">Monitoring Sistem</p>
+            <h2>Aktivitas Terbaru</h2>
+          </div>
+          <i data-lucide="activity"></i>
+        </div>
+        <div class="empty-activity">
+          <div><i data-lucide="inbox"></i></div>
+          <strong>Data Terhubung ke Cloud</strong>
+          <p>Seluruh log aktivitas tersinkronisasi otomatis dengan Google Apps Script Web App.</p>
+        </div>
+      </article>
+
+      <aside class="info-panel announcement-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="section-kicker">Informasi Pimpinan</p>
+            <h2>Pengumuman Portal</h2>
+          </div>
+          <i data-lucide="megaphone"></i>
+        </div>
+        <div class="announcement-content">
+          <span class="announcement-icon"><i data-lucide="info"></i></span>
+          <div>
+            <strong>Pusat Pemantauan DPMPTSP Kota Samarinda</strong>
+            <p>Gunakan setiap modul executive di bawah ini untuk melihat analitik mendalam, grafik tren, serta ekspor laporan resmi.</p>
+            <a href="dashboard.html">Buka Analitik Modul <i data-lucide="arrow-right"></i></a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Executive Modules Grid Section -->
+    <section class="container module-section" id="modul">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Direktori Modul</p>
+          <h2>Modul Analytics Eksekutif</h2>
+        </div>
+        <p class="section-caption">Pilih salah satu modul di bawah ini untuk langsung mengakses visualisasi dan laporan terperinci.</p>
+      </div>
+
+      <div class="cards-grid">
+        <a href="dashboard.html?module=dispensasi" class="premium-card">
+          <div>
+            <div class="premium-card-icon"><i data-lucide="user-check"></i></div>
+            <h3>Dispensasi Pegawai</h3>
+            <p>Monitoring permohonan dinas luar, cuti, sakit, dan izin pegawai DPMPTSP Kota Samarinda.</p>
+          </div>
+          <span class="card-link">Akses Modul <i data-lucide="arrow-up-right"></i></span>
+        </a>
+
+        <a href="dashboard.html?module=pbg" class="premium-card">
+          <div>
+            <div class="premium-card-icon"><i data-lucide="building"></i></div>
+            <h3>Retribusi PBG</h3>
+            <p>Monitoring realisasi penerimaan retribusi persetujuan bangunan gedung Kota Samarinda.</p>
+          </div>
+          <span class="card-link">Akses Modul <i data-lucide="arrow-up-right"></i></span>
+        </a>
+
+        <a href="dashboard.html?module=pegawai" class="premium-card">
+          <div>
+            <div class="premium-card-icon"><i data-lucide="users"></i></div>
+            <h3>Data Pegawai</h3>
+            <p>Direktori dan sebaran statistik Aparatur Sipil Negara (ASN) & Staf Kontrak DPMPTSP.</p>
+          </div>
+          <span class="card-link">Akses Modul <i data-lucide="arrow-up-right"></i></span>
+        </a>
+
+        <a href="dashboard.html?module=rapat" class="premium-card">
+          <div>
+            <div class="premium-card-icon"><i data-lucide="file-text"></i></div>
+            <h3>Hasil Rapat Pimpinan</h3>
+            <p>Monitoring notulen, keputusan, dan matriks tindak lanjut rapat pimpinan DPMPTSP.</p>
+          </div>
+          <span class="card-link">Akses Modul <i data-lucide="arrow-up-right"></i></span>
+        </a>
+
+        <a href="dashboard.html?module=skm" class="premium-card">
+          <div>
+            <div class="premium-card-icon"><i data-lucide="award"></i></div>
+            <h3>Monitoring SKM / IKM</h3>
+            <p>Indeks Kepuasan Masyarakat (IKM) sesuai 9 Unsur Standar PermenPAN-RB.</p>
+          </div>
+          <span class="card-link">Akses Modul <i data-lucide="arrow-up-right"></i></span>
+        </a>
+
+        <a href="dashboard.html?module=investasi" class="premium-card">
+          <div>
+            <div class="premium-card-icon"><i data-lucide="trending-up"></i></div>
+            <h3>Realisasi Investasi</h3>
+            <p>Target, realisasi penerimaan, dan historis tahunan investasi Kota Samarinda.</p>
+          </div>
+          <span class="card-link">Akses Modul <i data-lucide="arrow-up-right"></i></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="portal-footer">
+    <div class="container">
+      <div>
+        <strong>MATA PIMPINAN DPMPTSP</strong> &copy; 2026 DPMPTSP Kota Samarinda. All rights reserved.
+      </div>
+      <div>
+        Dark Executive Command Center Platform
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Core Scripts (Cache Busted v4.0) -->
+  <script src="js/utils.js?v=4.0"></script>
+  <script src="js/api.js?v=4.0"></script>
+  <script src="js/store.js?v=4.0"></script>
+  <script src="js/portal.js?v=4.0"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
